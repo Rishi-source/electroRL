@@ -1,0 +1,51 @@
+[project]
+name = "aem_rl"
+version = "0.1.0"
+description = "Advanced risk-sensitive RL controller for AEM electrolyzer with degradation awareness"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    # Numerics
+    "numpy>=2.0,<3.0",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "matplotlib>=3.7",
+    # Deep learning
+    "torch>=2.2",
+    # RL
+    "gymnasium>=1.0",
+    "stable-baselines3>=2.6",
+    "sb3-contrib>=2.6",
+    "d3rlpy>=2.8",
+    # Renewables
+    "pvlib>=0.11",
+    # Baselines
+    "catboost>=1.2",
+    # Logging / monitoring
+    "tensorboard>=2.15",
+    "scikit-learn>=1.3",
+    "python-dotenv>=1.0",
+    "psutil>=5.9",
+    "nvidia-ml-py>=12.535",
+    # Test
+    "pytest>=7.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipython>=8",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["physics*", "env*", "data*", "agent*", "baselines*", "analysis*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.uv]
+# Pin the index for reproducibility; remove if you need a different index
+default-groups = []

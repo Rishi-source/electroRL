@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: >-
+  AEM-RL: Advanced risk-sensitive reinforcement learning for
+  degradation-aware AEM water-electrolyzer control
+message: >-
+  If you use this software, please cite both the software and the underlying paper.
+type: software
+authors:
+  - family-names: Garg
+    given-names: Rishi
+    affiliation: BITS Pilani
+    email: f20221683@pilani.bits-pilani.ac.in
+abstract: >-
+  Reference implementation of the paper *Deep Reinforcement Learning Driven
+  Green Hydrogen Production via Degradation-Aware AEM Electrolyzer Control*,
+  plus an advanced RL stack (CVaR-TQC + REDQ + Lagrangian + Dyna + domain
+  randomization + multi-task fleet) built on the same physics simulator. The
+  package contains five baselines (B1 MPC, B2 SAC-no-degradation, B3 DDPG,
+  B4 CatBoost+SHAP, B5 fixed protocol), a vanilla-SAC paper baseline, and the
+  advanced agent — all trained against an AEM electrolyzer Gymnasium env that
+  models electrochemistry, three coupled degradation mechanisms (chemical,
+  mechanical, bubble), and stochastic renewable input.
+keywords:
+  - reinforcement learning
+  - anion exchange membrane
+  - water electrolysis
+  - green hydrogen
+  - degradation-aware control
+  - safe RL
+  - risk-sensitive RL
+license: MIT
+version: 0.1.0
+date-released: '2026-04-27'
+preferred-citation:
+  type: article
+  title: >-
+    Deep Reinforcement Learning Driven Green Hydrogen Production via
+    Degradation-Aware AEM Electrolyzer Control
+  authors:
+    - family-names: Garg
+      given-names: Rishi
+  year: 2026

@@ -1,0 +1,31 @@
+# Secrets
+.env
+
+# Python build / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Run artifacts
+runs/
+cache/
+d3rlpy_logs/
+catboost_info/
+*.zip
+*.tfevents.*
+
+# pretrained/: gitignore everything except the small calibration JSON
+pretrained/*
+!pretrained/material_calibration.json
+
+# uv venv
+.venv/
+
+# Datasets (43 MB; download separately, see README)
+datasets/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "status": "ok",
+    "n_materials": 8,
+    "ref_material": "h-CoOH-additives-ionomer",
+    "ref_slope_uV_per_h": 828.4488250678529,
+    "method": "Zenodo files lack temperature metadata; absolute Arrhenius fit is impossible. We expose per-material slope ratios as multiplicative scalings on A_chem. The reference (anchor) is the slowest-aging material in the dataset, treated as Sustainion-nominal."
+  },
+  "Co3O4-additives-ionomer": {
+    "dVdt_uV_per_h": 4411.564748664238,
+    "dVdt_uV_per_h_std": 667.3073442630831,
+    "n_replicates": 3,
+    "v_start_mean_V": 2.2844807409904777,
+    "A_chem_multiplier": 5.325090235118525
+  },
+  "Co3O4-ionomer": {
+    "dVdt_uV_per_h": 15705.39323343962,
+    "dVdt_uV_per_h_std": 4261.850365175072,
+    "n_replicates": 4,
+    "v_start_mean_V": 2.328789940724766,
+    "A_chem_multiplier": 18.957590086694
+  },
+  "IrOx-additives-ionomer": {
+    "dVdt_uV_per_h": 4040.1933699905244,
+    "dVdt_uV_per_h_std": 1389.528847532889,
+    "n_replicates": 3,
+    "v_start_mean_V": 2.1565390303730916,
+    "A_chem_multiplier": 4.876817067921628
+  },
+  "IrOx-ionomer": {
+    "dVdt_uV_per_h": 11657.417884421673,
+    "dVdt_uV_per_h_std": 3094.596897983565,
+    "n_replicates": 3,
+    "v_start_mean_V": 2.1577637179030265,
+    "A_chem_multiplier": 14.071379585174606
+  },
+  "e-CoOH-additive-ionomer": {
+    "dVdt_uV_per_h": -247.82451302162042,
+    "dVdt_uV_per_h_std": 391.73717616549607,
+    "n_replicates": 9,
+    "v_start_mean_V": 2.18575994815716,
+    "A_chem_multiplier": 0.2991428142846635
+  },
+  "e-CoOH-ionomer": {
+    "dVdt_uV_per_h": 6700.569281190257,
+    "dVdt_uV_per_h_std": 156.52962895216643,
+    "n_replicates": 6,
+    "v_start_mean_V": 2.178909777905097,
+    "A_chem_multiplier": 8.088090752789054
+  },
+  "h-CoOH-additives-ionomer": {
+    "dVdt_uV_per_h": 828.4488250678529,
+    "dVdt_uV_per_h_std": 721.4039114533284,
+    "n_replicates": 3,
+    "v_start_mean_V": 2.1929111549699702,
+    "A_chem_multiplier": 1.0
+  },
+  "h-CoOH-ionomer": {
+    "dVdt_uV_per_h": 7778.478221377734,
+    "dVdt_uV_per_h_std": 323.0337603356086,
+    "n_replicates": 3,
+    "v_start_mean_V": 2.1876039900811524,
+    "A_chem_multiplier": 9.38920786174167
+  }
+}
